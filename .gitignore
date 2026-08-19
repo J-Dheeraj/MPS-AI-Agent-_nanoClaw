@@ -15,6 +15,9 @@ mps_server/*.db
 # GTK4 client cache
 __pycache__/
 *.pyc
+# Python virtualenvs (local dev)
+.venv/
+venv/
 .env
 backups/
 deploy/secrets/
